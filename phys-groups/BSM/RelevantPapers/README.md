@@ -10,5 +10,9 @@
 | [2605.21452](https://arxiv.org/abs/2605.21452) | | | [28/4/26] |
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
+[2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
+[2610.40821](https://arxiv.org/abs/2610.40821) | The Yottascale at Tera-Z: Petascale SUSY?| L. Allwicher, F. N. C. Dahab, C. Grojean, G. M. Salla, L. Tabatt| |
+[2611.05501](https://arxiv.org/abs/2611.05501) |Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee | N. Vignaroli | [17/12/26](https://indico.cern.ch/event/1754164/) |
+[2611.20085](https://arxiv.org/abs/2611.20085) | The Future Circular Collider as a photon-photon collider | D. D'Enterria, P. R. Teles | |
 [2612.04481](https://arxiv.org/abs/2612.04481) | New Physics in Disguise: Standard Model Parameters at a Tera-Z Factory | A. Greljo, V. Maura, B. A. Stefanek, A. Valenti | |
 [2612.07366](https://arxiv.org/abs/2612.07366) | Long-lived dark photons and axion-like particles from low reheating freeze-in at the FCC-ee | P. Areyuna C., G. Cottin, J. Lucero | |
