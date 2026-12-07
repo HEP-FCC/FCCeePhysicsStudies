@@ -25,6 +25,7 @@
 | [2609.04039](https://arxiv.org/abs/2609.04039) | Exploring Extended Higgs Dynamics via Higgsstrahlung at FCC-ee |Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | |
 | [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
+|[2609.16342](https://arxiv.org/abs/2609.16342) | Top-quark pair production sensitivity to heavy new physics at the FCC-ee |J. de Piccoli, G. Durieux, S. Sanchez Cruz, M. Selvaggi | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7282090/attachments/3350442/6007221/ttbarEFTpresentationv6.pdf)|
 |[2609.19258](https://arxiv.org/abs/2609.19258) | A phenomenological profile of Higgs portals at future colliders |M. Detering, C. Englert, V. Maura, T. You |
 [2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/) [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252365/attachments/3349157/6004773/DarkPhotons_FCCbsmWS_2026_AxelG.pdf)|
 [2610.18703](https://arxiv.org/abs/2610.18703) | Multiboson production at multi-TeV lepton colliders as complementary probes to rare Higgs decays | D. Buttazzo, K. Chaudhary, R. Franceschini, A. Korajac | |
