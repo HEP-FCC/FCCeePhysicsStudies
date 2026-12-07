@@ -9,7 +9,7 @@
 | [2604.14281](https://arxiv.org/abs/2604.14281) | Probing τ lepton dipole moments at future Lepton Colliders | D. Buttazzo, G. Levati, Y. Ma, F. Maltoni, P. Paradisi, Z. Wang| |
 | [2605.21452](https://arxiv.org/abs/2605.21452) | Sensitivity of the FCC-ee to axion-like particles at different center-of-mass energies |J. D. Abdelhafiz, J. Alimena, E. Bakhishova, F. Blekman, C. Dorofeev, J. Niedziela, G. Polesello, A. Przybyl, L. Rygaard | [28/4/26](https://indico.cern.ch/event/1675247/) |
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
-| [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/2026](https://indico.cern.ch/event/1684308/) |
+| [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/26](https://indico.cern.ch/event/1684308/) |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
 [2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/)|
@@ -20,5 +20,6 @@
 [2611.05501](https://arxiv.org/abs/2611.05501) |Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee | N. Vignaroli | [17/12/26](https://indico.cern.ch/event/1754164/) |
 [2611.20085](https://arxiv.org/abs/2611.20085) | The Future Circular Collider as a photon-photon collider | D. D'Enterria, P. R. Teles | |
 |[2611.33071](https://arxiv.org/abs/2611.33071) | The Sensitivity of Higgs Factories to the Minimal Supersymmetric Standard Model via Precision Measurements | Kamal Maayergi, Devin G.E. Walker, Michael Fagundes-Rocha, Michael E. Peskin | |
+| [2612.02682](https://arxiv.org/abs/2612.02682) | Soft unclustered energy patterns from Higgs boson decays at the FCC-ee | A. Senol, H. Denizli | [16/11/26](https://indico.cern.ch/event/1752055/) |
 [2612.04481](https://arxiv.org/abs/2612.04481) | New Physics in Disguise: Standard Model Parameters at a Tera-Z Factory | A. Greljo, V. Maura, B. A. Stefanek, A. Valenti | |
 [2612.07366](https://arxiv.org/abs/2612.07366) | Long-lived dark photons and axion-like particles from low reheating freeze-in at the FCC-ee | P. Areyuna C., G. Cottin, J. Lucero | |
