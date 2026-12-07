@@ -23,6 +23,7 @@
 | [2609.04039](https://arxiv.org/abs/2609.04039) | Exploring Extended Higgs Dynamics via Higgsstrahlung at FCC-ee |Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | |
 | [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
+|[2609.19258](https://arxiv.org/abs/2609.19258) | A phenomenological profile of Higgs portals at future colliders |M. Detering, C. Englert, V. Maura, T. You |
 [2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/)|
 [2610.18703](https://arxiv.org/abs/2610.18703) | Multiboson production at multi-TeV lepton colliders as complementary probes to rare Higgs decays | D. Buttazzo, K. Chaudhary, R. Franceschini, A. Korajac | |
 [2610.27057](https://arxiv.org/abs/2610.27057) | Probing Lepton Flavor Violation at FCC-ee | L. Allwicher, R. Bartocci, M. Cepeda, C. Cornella, L. P. S. Leal, A. Lusiani, C. Martin Perez, P. Paradisi, E. Scantamburlo, O. Sumensari | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7256426/attachments/3350446/6007226/bsmatfcc_allwicher.pdf) |
