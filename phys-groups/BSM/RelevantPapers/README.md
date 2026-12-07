@@ -11,7 +11,7 @@
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
-[2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| | |
+[2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/)|
 [2610.18703](https://arxiv.org/abs/2610.18703) | Multiboson production at multi-TeV lepton colliders as complementary probes to rare Higgs decays | D. Buttazzo, K. Chaudhary, R. Franceschini, A. Korajac | |
 [2610.27057](https://arxiv.org/abs/2610.27057) | Probing Lepton Flavor Violation at FCC-ee | L. Allwicher, R. Bartocci, M. Cepeda, C. Cornella, L. P. S. Leal, A. Lusiani, C. Martin Perez, P. Paradisi, E. Scantamburlo, O. Sumensari | [BSM at FCCee workshop 2026](https://indico.cern.ch/event/1675240/contributions/7256426/attachments/3350446/6007226/bsmatfcc_allwicher.pdf) |
 [2610.40821](https://arxiv.org/abs/2610.40821) | The Yottascale at Tera-Z: Petascale SUSY?| L. Allwicher, F. N. C. Dahab, C. Grojean, G. M. Salla, L. Tabatt| |
