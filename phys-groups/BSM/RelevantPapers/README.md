@@ -11,6 +11,7 @@
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
 | [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/26](https://indico.cern.ch/event/1684308/) |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
+| [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
 [2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/)|
 [2610.18703](https://arxiv.org/abs/2610.18703) | Multiboson production at multi-TeV lepton colliders as complementary probes to rare Higgs decays | D. Buttazzo, K. Chaudhary, R. Franceschini, A. Korajac | |
