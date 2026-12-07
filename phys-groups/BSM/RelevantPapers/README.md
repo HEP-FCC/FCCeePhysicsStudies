@@ -26,6 +26,7 @@
 | [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/26](https://indico.cern.ch/event/1684308/) |
 |[2607.06753](https://arxiv.org/abs/2607.06753) | Phenomenology of Leptophilic Gauge Interactions at Future e+e− Colliders |S. O. Kara | |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
+|[2608.10064](https://arxiv.org/abs/2608.10064) |Electroweak precision observables at NLL order in the SMEFT | U. A. Haisch, B. A. Stefanek|
 | [2609.04039](https://arxiv.org/abs/2609.04039) | Exploring Extended Higgs Dynamics via Higgsstrahlung at FCC-ee |Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | |
 | [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
@@ -39,6 +40,7 @@
 [2610.40821](https://arxiv.org/abs/2610.40821) | The Yottascale at Tera-Z: Petascale SUSY?| L. Allwicher, F. N. C. Dahab, C. Grojean, G. M. Salla, L. Tabatt| |
 |[2611.05464](https://arxiv.org/abs/2611.05464) | Flavour Chains at the TeV Edge | A. Greljo, X. Ponce Diaz, L. Schoneweiss | |
 [2611.05501](https://arxiv.org/abs/2611.05501) |Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee | N. Vignaroli | [17/12/26](https://indico.cern.ch/event/1754164/) |
+|[2611.15807](https://arxiv.org/abs/2611.15807) | A triple-threat challenge for T and S at two loops |U. Haisch, S. Martellini, B. A. Stefanek | |
 [2611.20085](https://arxiv.org/abs/2611.20085) | The Future Circular Collider as a photon-photon collider | D. D'Enterria, P. R. Teles | |
 |[2611.33071](https://arxiv.org/abs/2611.33071) | The Sensitivity of Higgs Factories to the Minimal Supersymmetric Standard Model via Precision Measurements | Kamal Maayergi, Devin G.E. Walker, Michael Fagundes-Rocha, Michael E. Peskin | |
 | [2612.02682](https://arxiv.org/abs/2612.02682) | Soft unclustered energy patterns from Higgs boson decays at the FCC-ee | A. Senol, H. Denizli | [16/11/26](https://indico.cern.ch/event/1752055/) |
