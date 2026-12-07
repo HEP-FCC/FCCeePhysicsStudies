@@ -10,6 +10,5 @@
 | [2605.21452](https://arxiv.org/abs/2605.21452) | | | [28/4/26] |
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
-| [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
 [2612.04481](https://arxiv.org/abs/2612.04481) | New Physics in Disguise: Standard Model Parameters at a Tera-Z Factory | A. Greljo, V. Maura, B. A. Stefanek, A. Valenti | |
 [2612.07366](https://arxiv.org/abs/2612.07366) | Long-lived dark photons and axion-like particles from low reheating freeze-in at the FCC-ee | P. Areyuna C., G. Cottin, J. Lucero | |
