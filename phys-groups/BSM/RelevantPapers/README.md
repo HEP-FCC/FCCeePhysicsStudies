@@ -44,6 +44,7 @@
 [2611.05501](https://arxiv.org/abs/2611.05501) |Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee | N. Vignaroli | [17/12/26](https://indico.cern.ch/event/1754164/) |
 |[2611.15807](https://arxiv.org/abs/2611.15807) | A triple-threat challenge for T and S at two loops |U. Haisch, S. Martellini, B. A. Stefanek | |
 [2611.20085](https://arxiv.org/abs/2611.20085) | The Future Circular Collider as a photon-photon collider | D. D'Enterria, P. R. Teles | |
+|[2611.27681](https://arxiv.org/abs/2611.27681) | Zeroing in on BSM at Colliders | C. Cesarotti, M. McCullough, M. Riembau | |
 |[2611.33071](https://arxiv.org/abs/2611.33071) | The Sensitivity of Higgs Factories to the Minimal Supersymmetric Standard Model via Precision Measurements | Kamal Maayergi, Devin G.E. Walker, Michael Fagundes-Rocha, Michael E. Peskin | |
 | [2612.02682](https://arxiv.org/abs/2612.02682) | Soft unclustered energy patterns from Higgs boson decays at the FCC-ee | A. Senol, H. Denizli | [16/11/26](https://indico.cern.ch/event/1752055/) |
 [2612.04481](https://arxiv.org/abs/2612.04481) | New Physics in Disguise: Standard Model Parameters at a Tera-Z Factory | A. Greljo, V. Maura, B. A. Stefanek, A. Valenti | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7256417/attachments/3350403/6007132/slides_AV.pdf) |
