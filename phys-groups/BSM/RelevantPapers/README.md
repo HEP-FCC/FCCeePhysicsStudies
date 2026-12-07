@@ -23,6 +23,7 @@
 | [2606.07232](https://arxiv.org/abs/2606.07232) | Current and future constraints on heavy New Physics from τ weak dipole moments | N. Kosnik, Z. Polonsky, A. Smolkovic| |
 |[2606.12533](https://arxiv.org/abs/2606.12533) |Constraining the real scalar singlet extension of the SM | M. Bosse, G. Hiller, D. Litim, F. Maltoni, M. J. Ramsey-Musolf, S. Tentori, G. Xia | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252340/attachments/3348987/6004219/FCCee_BSM_tentori.pdf) |
 | [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/26](https://indico.cern.ch/event/1684308/) |
+|[2607.06753](https://arxiv.org/abs/2607.06753) | Phenomenology of Leptophilic Gauge Interactions at Future e+e− Colliders |S. O. Kara | |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
 | [2609.04039](https://arxiv.org/abs/2609.04039) | Exploring Extended Higgs Dynamics via Higgsstrahlung at FCC-ee |Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | |
 | [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
