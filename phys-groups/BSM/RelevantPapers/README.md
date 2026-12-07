@@ -1,7 +1,8 @@
 # Running list of relevant theory and experimental papers
 
 | arxiv number | Title | Authors | Presented? |
-|-----:|-----------| ---------| ----|
+|-----:|-----------| ---------| -----------|
+|[2508.04471](https://arxiv.org/abs/2508.04471) |Prospects of searches for invisible B-meson decays at FCC-ee |P. Alvarez Cartelle, M. Kenzie, R. Mangrulkar, A. Wiederhold, E. Wood | [BSM at FCCee workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252322/attachments/3348145/6002544/B2Inv_FCC_BSM_Sept_2026.pdf) |
 | [2604.24152](https://arxiv.org/abs/2604.24152) | Probing the electron Yukawa coupling via resonant Higgs boson production at FCC-ee via e+e−→H→WW∗ in lepton-plus-jets final states | Apranik Fatehi, Reza Jafari Seyedabad, Amir Amiri, Kazem Azizi, David d'Enterria, Louis Portales, Michele Selvaggi| [Higgs WG meeting 5/5/2026](https://indico.cern.ch/event/1680632/) |
 | [2604.16596](https://arxiv.org/abs/2604.16596) | New Physics Reach through Precision at Future Colliders: a Multi-Pronged Approach| Tommaso Armadillo, Eugenia Celada, Jaco ter Hoeve, Fabio Maltoni, Luca Mantani, Juan Rojo, Alejo N. Rossia, Simone Tentori, Marion O. A. Thomas, Eleni Vryonidou| [28/5/26](https://indico.cern.ch/event/1680211/) |
 | [2604.16599](https://arxiv.org/abs/2604.16599) | The effect of the two-loop SMEFT RGEs at future colliders | Luca Mantani, Pablo Olgoso, Alejo N. Rossia| |
