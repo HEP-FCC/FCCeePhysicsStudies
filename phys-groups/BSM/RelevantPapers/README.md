@@ -2,6 +2,7 @@
 
 | arxiv number | Title | Authors | Presented? |
 |-----:|-----------| ---------| -----------|
+|[2506.18555](https://arxiv.org/abs/2506.18555) | Z and Higgs Factory Implications of Two Higgs Doublets with First-Order Phase Transitions | Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252358/attachments/3349177/6004761/2026_CERN_ee.pdf) |
 |[2507.17803](https://arxiv.org/abs/2507.17803) | The Dark Side of a Tera-Z Factory | P. Olgoso, P. Paradisi, N. Selimovic | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252334/attachments/3348144/6003077/BSM_FCCee_Selimovic.pdf)|
 |[2508.04471](https://arxiv.org/abs/2508.04471) |Prospects of searches for invisible B-meson decays at FCC-ee |P. Alvarez Cartelle, M. Kenzie, R. Mangrulkar, A. Wiederhold, E. Wood | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252322/attachments/3348145/6002544/B2Inv_FCC_BSM_Sept_2026.pdf) |
 |[2510.17675](https://arxiv.org/abs/2510.17675) | Probing the Higgs Portal to a Strongly-Interacting Dark Sector at the FCC-ee | C. Cazzaniga, A. de Cosa, F. Kahlhoefer, A. S. Maria, R. Seidita, E. Sitti|  [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252325/attachments/3348077/6002400/BSMFCCee26.pdf) |
@@ -19,6 +20,7 @@
 |[2606.12533](https://arxiv.org/abs/2606.12533) |Constraining the real scalar singlet extension of the SM | M. Bosse, G. Hiller, D. Litim, F. Maltoni, M. J. Ramsey-Musolf, S. Tentori, G. Xia | [Workshop 2026](https://indico.cern.ch/event/1675240/contributions/7252340/attachments/3348987/6004219/FCCee_BSM_tentori.pdf) |
 | [2606.16284](https://arxiv.org/abs/2606.16284) | Search for Invisibly Decaying Light Scalars at the FCC-ee | A. Desai, T. Robens | [18/06/26](https://indico.cern.ch/event/1684308/) |
 | [2608.05874](https://arxiv.org/abs/2608.05874) | Descoped and Upscoped FCC-ee Running Scenarios in the SMEFT | Eugenia Celada, Elie Hammou, Jaco ter Hoeve, Marion O.A. Thomas | |
+| [2609.04039](https://arxiv.org/abs/2609.04039) | Exploring Extended Higgs Dynamics via Higgsstrahlung at FCC-ee |Anisha, F. Arco, S. di Noi, C. Englert, M. Muhlleitner | |
 | [2609.03000](https://arxiv.org/abs/2609.03000) |Yukawa coupling deviations from four-quark interactions | S. Renner, B. Smith | |
 [2609.10681](https://arxiv.org/abs/2609.10681) | Opening the Topological Portal to Dark Sectors with Colliders | J. Davighi, A. Greljo, L. Schoneweiss, N. Selimovic | [17/12/26](https://indico.cern.ch/event/1754164/) |
 [2609.21648](https://arxiv.org/abs/2609.21648) | Dark photons in exotic Higgs boson decays at FCC-ee| S. B. Abdesselem, A. Gallen, R. Gonzalez Suarez, G. Ripellino | [18/06/26](https://indico.cern.ch/event/1684308/)|
